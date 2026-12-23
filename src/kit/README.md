@@ -379,12 +379,12 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 | `TearTicket` | A ticket whose stub you pull down to tear off along the perforation; tapping tears it too. | `children`, `stub`, `onTear`, `tornLabel` |
 | `ScrubChart` | A line chart you scrub: a ruler and lit dot follow the finger, the headline number rolls. | `points`, `labels`, `title`, `format`, `glow` |
 | `Sparkfall` | Confetti for a win: pieces in the party colours shoot up, tumble, flutter and fall with gravity. Wrap what it celebrates. | `fire`, `count`, `height`, `colors` |
-| `PopButton` | The kit button with a press you can feel: the ink face sinks onto a thin base, gives, and its state light swells on release. | `label`, `onPress`, `icon`, `glow`, `variant`, `depth`, `block` |
+| `PopButton` | Looks exactly like Button, with a press you can feel: the face dips, springs back with a small give, and its state light swells on release. | `label`, `onPress`, `icon`, `glow`, `variant`, `depth`, `block`, `side` |
 | `Lanterns` | A reaction button that lets go of coloured icons; each floats up, sways and fades. Hold it for a stream; the count rolls. | `count`, `onReact`, `icons`, `rise`, `label` |
 | `Motes`, `MoteShape` | A swarm of coloured dots that pours into a new shape on its own springs: ring, bars, heart, tick, star or scattered. For thinking, building, done. | `shape`, `size`, `count`, `colors`, `alive` |
-| `PrismWall` | A curved wall of colourful tiles drifting in alternate directions, faded at the edges. For a welcome screen. | `width`, `height`, `icons`, `rows`, `speed`, `fade` |
+| `PrismWall` | A curved wall of app tiles drifting in alternate directions, each icon on a chip lit by a state light, faded at the edges. For a welcome screen. | `width`, `height`, `icons`, `rows`, `speed`, `fade` |
 | `WidgetDrop`, `DropApp` | Add to Home, shown: the widget preview arcs into its slot on a home grid, lands with a ring in its state light, and the apps around it make room. | `added`, `children`, `width`, `apps`, `glow`, `onLanded` |
-| `LevelHalo` | An XP ring in the party colours: points fill it, a full ring bursts with confetti, the level rolls up and the ring starts again. | `xp`, `per`, `size`, `unit` |
+| `LevelHalo` | An XP ring lit by one state light: points fill it, a full ring bursts with confetti, the level rolls up and the ring starts again. | `xp`, `per`, `size`, `unit`, `glow` |
 
 ### Insights: `insights/`
 | Part | What it does | Main props |

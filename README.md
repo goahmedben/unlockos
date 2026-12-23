@@ -387,7 +387,7 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 | [MaskedValue](https://unlockos.app/components/masked-value) | Hide a balance or key: each character flips into a dot, one after another. | `npx unlockos add MaskedValue` |
 | [ConsentPill](https://unlockos.app/components/consent-pill) | A consent card that shrinks into a pill saying what was chosen, then fades. | `npx unlockos add ConsentPill` |
 | [Sparkfall](https://unlockos.app/components/sparkfall) | Confetti for a win: pieces in the party colours shoot up, tumble, flutter and fall with gravity. | `npx unlockos add Sparkfall` |
-| [PopButton](https://unlockos.app/components/pop-button) | The kit button with a press you can feel: the ink face sinks onto a thin base, gives, and its state light swells on release. | `npx unlockos add PopButton` |
+| [PopButton](https://unlockos.app/components/pop-button) | Looks exactly like Button, with a press you can feel: the face dips, springs back with a small give, and its state light swells on release. | `npx unlockos add PopButton` |
 | [Lanterns](https://unlockos.app/components/lanterns) | A reaction button that lets go of coloured icons; each floats up, sways and fades. | `npx unlockos add Lanterns` |
 
 ### Navigation and layout
