@@ -260,6 +260,7 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 ### Feedback and status: `feedback/`
 | Part | What it does | Main props |
 |---|---|---|
+| `ReviewPrompt` | Ask for a review without sending unhappy people to the store: Enjoying it? Yes → stars → the store (4–5); Not really → a private note to you. | `open`, `onClose`, `onRate`, `onFeedback` |
 | `FeedbackSheet` | After a thumbs down (or up): reasons to tick and a note. | `vote`, `onClose`, `onSend`, `reasons` |
 | `MemoryChip` | "Saved to memory" with undo, then it fades. | `visible`, `text`, `onUndo`, `onOpen`, `hideAfter` |
 | `IslandAlert` | A short alert that grows out of the top of the screen from a camera-sized pill into a card, rolls its amount, then folds back. | `fire`, `title`, `sub`, `lead`, `amount`, `format`, `hold` |
@@ -320,6 +321,14 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 ### Forms: `forms/`
 | Part | What it does | Main props |
 |---|---|---|
+| `CodeInput` | A one-time code in boxes: one hidden field takes typing, paste and the SMS code the phone offers; each digit pops in, the caret blinks in the next box, a wrong code shakes. | `value`, `onChange`, `onComplete`, `length`, `error`, `secure` |
+| `PhoneField`, `COUNTRIES`, `formatPhone`, `Country` | A phone number with its country: country and dial code open a searchable list, the number groups itself for that country. | `country`, `onCountry`, `value`, `onChange`, `error` |
+| `DateField` | A field that opens a sheet: a month you page through, hour and minute wheels that tick, or both. Min, max, week start, locale. | `label`, `value`, `onChange`, `mode`, `min`, `max`, `minuteStep` |
+| `Select`, `SelectOption` | A field that opens a sheet of choices with icons, a second line and a check; search for long lists. | `label`, `options`, `value`, `onChange`, `search` |
+| `RangeSlider` | Two thumbs on one track for a range; the part between takes the user's light, each step ticks. | `value`, `onChange`, `min`, `max`, `step`, `format`, `minGap` |
+| `StarRating` | Stars to tap or slide across; each newly lit star pops. Read-only without onChange. | `value`, `onChange`, `max`, `size`, `glow` |
+| `TagInput` | Tags in one field: Enter or a comma makes a chip, backspace removes one, suggestions underneath. | `label`, `tags`, `onChange`, `suggestions`, `max` |
+| `SearchSuggest` | A search field with recent searches (removable), suggestions with the typed part in bold, and trending chips. | `value`, `onChange`, `onSubmit`, `recent`, `suggestions`, `trending` |
 | `CardInput`, `cardBrand`, `luhn` | (`forms/CardInput.tsx`) A card form whose card face fills in as you type and flips for the security code; brand, spacing, expiry and checksum checks. For the look only: take real numbers with your payment provider's fields and never store or log them. | `onChange`, `glow` |
 | `PasswordField`, `passwordScore`, `PASSWORD_RULES` | (`forms/PasswordField.tsx`) Password with show/hide, a four-step strength meter and a checklist that ticks as you type. | `value`, `onChange`, `label`, `rules`, `checklist` |
 
@@ -435,6 +444,12 @@ Templates built only from kit parts, each with demo defaults so it runs on its o
 - **Ride**: pick a ride, book it, and watch the car come along the route on a drawn map with the minutes rolling down, then the driver card says they're here.
 - **Bouquet**: tap stems into a vase and they fan out, wrap it in paper and a bow, see the bill, send it.
 - **Year planner**: turn a dial of months; each month's scene opens in slats like blinds, with its plans underneath.
+- **Code sign in**: a one-time code by text or email: where to send it, then the code fills its boxes, resend after a countdown.
+- **Delete account**: what goes with it, an optional reason, hold to delete, each step ticks off, a goodbye. App Store review asks for it.
+- **Profile**: photo, name, email, phone with country, birthday and interests; Save lights up only when something changed.
+- **Notifications ask**: real examples drop in, then Turn on or Not now, before the system asks.
+- **Update required**: an update the app needs (what's new, Update now) or maintenance (when it'll be back, Check again).
+- **Inbox**: notifications by day, unread lit by their state, All or Unread, swipe to read or delete.
 
 The auth, purchase and storage calls are yours: each screen takes them as props and shows loading and errors.
 
