@@ -57,45 +57,57 @@ Recorded from [unlockos.app](https://unlockos.app). Items marked <sup>Pro</sup> 
 <sub>A glass orb for each AI state: idle, listening, thinking, searching, creating, speaking.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://unlockos.app/components/streamed-answer"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/streamed-answer-dark.jpg"><img alt="StreamedAnswer: The answer arrives word by word, with code, tables and citations." src="./.github/assets/showcase/streamed-answer-light.jpg" width="100%"></picture></a>
-<br><a href="https://unlockos.app/components/streamed-answer"><b>StreamedAnswer</b></a><br>
-<sub>The answer arrives word by word, with code, tables and citations.</sub>
+<a href="https://unlockos.app/components/photo-wheel"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/photo-wheel-dark.jpg"><img alt="PhotoWheel: A ring of photos that deals in and spins under your finger with momentum." src="./.github/assets/showcase/photo-wheel-light.jpg" width="100%"></picture></a>
+<br><a href="https://unlockos.app/components/photo-wheel"><b>PhotoWheel</b></a> <sup><a href="https://unlockos.app/pricing">Pro</a></sup><br>
+<sub>A ring of photos that deals in and spins under your finger with momentum.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://unlockos.app/components/citylight"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/citylight-dark.jpg"><img alt="Citylight: A skyline that moves with the city and the time of day. Pair it with local pricing." src="./.github/assets/showcase/citylight-light.jpg" width="100%"></picture></a>
+<a href="https://unlockos.app/components/podium"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/podium-dark.jpg"><img alt="Podium: The top three rise in turn, the winner lit and ringed, scores counting up." src="./.github/assets/showcase/podium-light.jpg" width="100%"></picture></a>
+<br><a href="https://unlockos.app/components/podium"><b>Podium</b></a><br>
+<sub>The top three rise in turn, the winner lit and ringed, scores counting up.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://unlockos.app/components/citylight"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/citylight-dark.jpg"><img alt="Citylight: A drawn skyline: change the city and the old one sinks as the new one rises, by day or night." src="./.github/assets/showcase/citylight-light.jpg" width="100%"></picture></a>
 <br><a href="https://unlockos.app/components/citylight"><b>Citylight</b></a> <sup><a href="https://unlockos.app/pricing">Pro</a></sup><br>
-<sub>A skyline that moves with the city and the time of day. Pair it with local pricing.</sub>
+<sub>A drawn skyline: change the city and the old one sinks as the new one rises, by day or night.</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://unlockos.app/components/weather-card"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/weather-card-dark.jpg"><img alt="WeatherCard: An answer card the model can return instead of a paragraph." src="./.github/assets/showcase/weather-card-light.jpg" width="100%"></picture></a>
+<a href="https://unlockos.app/components/weather-card"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/weather-card-dark.jpg"><img alt="WeatherCard: An answer card the model returns instead of a paragraph: now, the next hours, one line of advice." src="./.github/assets/showcase/weather-card-light.jpg" width="100%"></picture></a>
 <br><a href="https://unlockos.app/components/weather-card"><b>WeatherCard</b></a><br>
-<sub>An answer card the model can return instead of a paragraph.</sub>
+<sub>An answer card the model returns instead of a paragraph: now, the next hours, one line of advice.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://unlockos.app/components/gen-image"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/image-reveal-dark.jpg"><img alt="GenImage: A generated image develops in place, from noise to the finished picture." src="./.github/assets/showcase/image-reveal-light.jpg" width="100%"></picture></a>
+<br><a href="https://unlockos.app/components/gen-image"><b>GenImage</b></a> <sup><a href="https://unlockos.app/pricing">Pro</a></sup><br>
+<sub>A generated image develops in place, from noise to the finished picture.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://unlockos.app/components/slide-to-start"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/slide-to-start-dark.jpg"><img alt="SlideToStart: Slide to confirm, with a spring back if you let go early." src="./.github/assets/showcase/slide-to-start-light.jpg" width="100%"></picture></a>
-<br><a href="https://unlockos.app/components/slide-to-start"><b>SlideToStart</b></a><br>
-<sub>Slide to confirm, with a spring back if you let go early.</sub>
+<a href="https://unlockos.app/components/month-fill"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/month-fill-dark.jpg"><img alt="MonthFill: Logged days fill in turn, a new one pops with a ring, and today breathes until it is logged." src="./.github/assets/showcase/month-fill-light.jpg" width="100%"></picture></a>
+<br><a href="https://unlockos.app/components/month-fill"><b>MonthFill</b></a><br>
+<sub>Logged days fill in turn, a new one pops with a ring, and today breathes until it is logged.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://unlockos.app/components/model-arena"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/model-arena-dark.jpg"><img alt="ModelArena: Two hidden models answer the same prompt; the user picks the better one." src="./.github/assets/showcase/model-arena-light.jpg" width="100%"></picture></a>
-<br><a href="https://unlockos.app/components/model-arena"><b>ModelArena</b></a> <sup><a href="https://unlockos.app/pricing">Pro</a></sup><br>
-<sub>Two hidden models answer the same prompt; the user picks the better one.</sub>
+<a href="https://unlockos.app/components/city-clock"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/city-clock-dark.jpg"><img alt="CityClock: A city's local time on its skyline. When it is night there, the card turns to night." src="./.github/assets/showcase/city-clock-light.jpg" width="100%"></picture></a>
+<br><a href="https://unlockos.app/components/city-clock"><b>CityClock</b></a> <sup><a href="https://unlockos.app/pricing">Pro</a></sup><br>
+<sub>A city's local time on its skyline. When it is night there, the card turns to night.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://unlockos.app/components/password-field"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/password-field-dark.jpg"><img alt="PasswordField: Strength and rules update as you type; the field says what is missing." src="./.github/assets/showcase/password-field-light.jpg" width="100%"></picture></a>
-<br><a href="https://unlockos.app/components/password-field"><b>PasswordField</b></a><br>
-<sub>Strength and rules update as you type; the field says what is missing.</sub>
+<a href="https://unlockos.app/components/streamed-answer"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/streamed-answer-dark.jpg"><img alt="StreamedAnswer: The answer arrives word by word, with headings, tables, math, code and citations." src="./.github/assets/showcase/streamed-answer-light.jpg" width="100%"></picture></a>
+<br><a href="https://unlockos.app/components/streamed-answer"><b>StreamedAnswer</b></a><br>
+<sub>The answer arrives word by word, with headings, tables, math, code and citations.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://unlockos.app/components/flight-card"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/flight-card-dark.jpg"><img alt="FlightCard: A flight result with times, route and a select button." src="./.github/assets/showcase/flight-card-light.jpg" width="100%"></picture></a>
-<br><a href="https://unlockos.app/components/flight-card"><b>FlightCard</b></a> <sup><a href="https://unlockos.app/pricing">Pro</a></sup><br>
-<sub>A flight result with times, route and a select button.</sub>
+<a href="https://unlockos.app/components/card-fan"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/card-fan-dark.jpg"><img alt="CardFan: Stacked cards fan out into a list; pick one and it springs to the top." src="./.github/assets/showcase/card-fan-light.jpg" width="100%"></picture></a>
+<br><a href="https://unlockos.app/components/card-fan"><b>CardFan</b></a> <sup><a href="https://unlockos.app/pricing">Pro</a></sup><br>
+<sub>Stacked cards fan out into a list; pick one and it springs to the top.</sub>
 </td>
 </tr>
 </table>
