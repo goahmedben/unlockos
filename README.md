@@ -537,7 +537,7 @@ DESIGN.md             design rules for people and coding agents
 
 ## UnlockOS Pro
 
-[UnlockOS Pro](https://unlockos.app/pricing) adds 167 more parts, 20 screens and 7 complete app templates: answer cards for travel, shopping and health, voice parts, more orb looks, bold backgrounds, theme switch shapes, and apps you can ship.
+[UnlockOS Pro](https://unlockos.app/pricing) adds 167 more parts, 20 screens and 12 complete app templates: answer cards for travel, shopping and health, voice parts, more orb looks, bold backgrounds, theme switch shapes, and apps you can ship.
 
 - The source of every Pro item, added with the same CLI or through the MCP server
 - Every new Pro release, and updates to the ones you have
