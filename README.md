@@ -12,8 +12,8 @@
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-111111?style=flat-square"></a>
   <a href="https://www.npmjs.com/package/unlockos"><img alt="npm: unlockos" src="https://img.shields.io/npm/v/unlockos?style=flat-square&color=111111&label=npm"></a>
   <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo%20SDK-58-111111?style=flat-square">
-  <img alt="98 free parts" src="https://img.shields.io/badge/free%20parts-98-2f6fe0?style=flat-square">
-  <img alt="4 free screens" src="https://img.shields.io/badge/free%20screens-4-2f6fe0?style=flat-square">
+  <img alt="107 free parts" src="https://img.shields.io/badge/free%20parts-107-2f6fe0?style=flat-square">
+  <img alt="10 free screens" src="https://img.shields.io/badge/free%20screens-10-2f6fe0?style=flat-square">
 </p>
 
 <p align="center">
@@ -31,12 +31,12 @@
 </p>
 
 <p align="center">
-  Updated December 23, 2026 · 98 parts · 4 screens
+  Updated December 24, 2026 · 107 parts · 10 screens
 </p>
 
 UnlockOS is a kit of animated parts and screens for AI apps, built for Expo and React Native. The source goes into your app, so you can change anything.
 
-- **98 free parts and 4 free screens:** the composer, streamed answers, the orb, sheets, menus, fields, answer cards and more
+- **107 free parts and 10 free screens:** the composer, streamed answers, the orb, sheets, menus, fields, answer cards and more
 - **Lit by what the AI is doing.** Every part uses the same lights: cool blue at rest, violet while thinking, teal while searching, magenta while creating, warm while answering
 - **Dark and light,** each tuned on its own, with an animated theme switch
 - **Native.** Reanimated, Skia and SVG, on iOS, Android and the web
@@ -112,14 +112,24 @@ Recorded from [unlockos.app](https://unlockos.app). Items marked <sup>Pro</sup> 
 </tr>
 </table>
 
-**Four whole screens are free too:**
+**10 whole screens are free too:**
 
 <table>
 <tr>
 <td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/onboarding-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/onboarding-dark.jpg"><img alt="OnboardingScreen: One orb stays while pages slide under it, changing state with each page; the Continue button takes the page's light." src="./.github/assets/screens/onboarding-light.jpg" width="100%"></picture></a><br><b>Onboarding</b></td>
-<td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/sign-in-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/signin-dark.jpg"><img alt="SignInScreen: Apple, Google, or an emailed link (no passwords)." src="./.github/assets/screens/signin-light.jpg" width="100%"></picture></a><br><b>SignIn</b></td>
+<td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/sign-in-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/signin-dark.jpg"><img alt="SignInScreen: Apple, Google, or an emailed link (no passwords)." src="./.github/assets/screens/signin-light.jpg" width="100%"></picture></a><br><b>Sign In</b></td>
 <td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/paywall-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/paywall-dark.jpg"><img alt="PaywallScreen: The orb moves through its states (Pro = everything it can do); each feature carries the light of the state it unlocks." src="./.github/assets/screens/paywall-light.jpg" width="100%"></picture></a><br><b>Paywall</b></td>
 <td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/states-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/empty-dark.jpg"><img alt="StatesScreen: Copy and actions for empty, offline, error, blocked mic." src="./.github/assets/screens/empty-light.jpg" width="100%"></picture></a><br><b>States</b></td>
+</tr>
+<tr>
+<td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/code-sign-in-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/code-dark.jpg"><img alt="CodeSignInScreen: A one-time code by text or email: where to send it, then the code fills its boxes, resend after a countdown." src="./.github/assets/screens/code-light.jpg" width="100%"></picture></a><br><b>Code Sign In</b></td>
+<td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/delete-account-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/delete-dark.jpg"><img alt="DeleteAccountScreen: What goes with it, an optional reason, hold to delete, each step ticks off, a goodbye." src="./.github/assets/screens/delete-light.jpg" width="100%"></picture></a><br><b>Delete Account</b></td>
+<td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/profile-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/profile-dark.jpg"><img alt="ProfileScreen: Photo, name, email, phone with country, birthday and interests; Save lights up only when something changed." src="./.github/assets/screens/profile-light.jpg" width="100%"></picture></a><br><b>Profile</b></td>
+<td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/notify-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/notify-dark.jpg"><img alt="NotifyScreen: Real examples drop in, then Turn on or Not now, before the system asks." src="./.github/assets/screens/notify-light.jpg" width="100%"></picture></a><br><b>Notify</b></td>
+</tr>
+<tr>
+<td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/update-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/update-dark.jpg"><img alt="UpdateScreen: An update the app needs (what's new, Update now) or maintenance (when it'll be back, Check again)." src="./.github/assets/screens/update-light.jpg" width="100%"></picture></a><br><b>Update</b></td>
+<td width="25%" valign="top" align="center"><a href="https://unlockos.app/components/inbox-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/screens/inbox-dark.jpg"><img alt="InboxScreen: Notifications by day, unread lit by their state, All or Unread, swipe to read or delete." src="./.github/assets/screens/inbox-light.jpg" width="100%"></picture></a><br><b>Inbox</b></td>
 </tr>
 </table>
 
@@ -217,9 +227,9 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 
 ## Parts
 
-98 free parts, grouped as on the site. Click a name for the live preview, props and files.
+107 free parts, grouped as on the site. Click a name for the live preview, props and files.
 
-[Theme](#theme) (3) · [Backgrounds](#backgrounds) (2) · [Orb](#orb) (2) · [Glow](#glow) (1) · [Chat](#chat) (10) · [Responses](#responses) (7) · [Prompt input](#prompt-input) (2) · [Answer cards](#answer-cards) (6) · [Indicators](#indicators) (2) · [Feedback and status](#feedback-and-status) (2) · [Mobile](#mobile) (6) · [Controls](#controls) (19) · [Forms](#forms) (2) · [Overlays](#overlays) (4) · [Display](#display) (10) · [Motion](#motion) (14) · [Navigation and layout](#navigation-and-layout) (3) · [Inputs](#inputs) (2) · [Icons](#icons) (1)
+[Theme](#theme) (3) · [Backgrounds](#backgrounds) (2) · [Orb](#orb) (2) · [Glow](#glow) (1) · [Chat](#chat) (10) · [Responses](#responses) (7) · [Prompt input](#prompt-input) (2) · [Answer cards](#answer-cards) (6) · [Indicators](#indicators) (2) · [Feedback and status](#feedback-and-status) (3) · [Mobile](#mobile) (6) · [Controls](#controls) (19) · [Forms](#forms) (10) · [Overlays](#overlays) (4) · [Display](#display) (10) · [Motion](#motion) (14) · [Navigation and layout](#navigation-and-layout) (3) · [Inputs](#inputs) (2) · [Icons](#icons) (1)
 
 ### Theme
 
@@ -305,6 +315,7 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 
 | Part | What it does | Add |
 | --- | --- | --- |
+| [ReviewPrompt](https://unlockos.app/components/review-prompt) | Ask for a review without sending unhappy people to the store: Enjoying it? | `npx unlockos add ReviewPrompt` |
 | [LimitBanner](https://unlockos.app/components/limit-banner) | Out of messages until a time (with upgrade), offline with retry, a calm safety note with an action, an error inside the thread with retry. | `npx unlockos add LimitBanner` |
 | [PermissionPrompt](https://unlockos.app/components/permission-prompt) | Ask for the mic, camera, notifications, photos, location or contacts, saying why first. | `npx unlockos add PermissionPrompt` |
 
@@ -347,6 +358,14 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 
 | Part | What it does | Add |
 | --- | --- | --- |
+| [CodeInput](https://unlockos.app/components/code-input) | A one-time code in boxes: one hidden field takes typing, paste and the SMS code the phone offers; each digit pops in, the caret blinks in the next box, a wrong code shakes. | `npx unlockos add CodeInput` |
+| [PhoneField](https://unlockos.app/components/phone-field) | A phone number with its country: country and dial code open a searchable list, the number groups itself for that country. | `npx unlockos add PhoneField` |
+| [DateField](https://unlockos.app/components/date-field) | A field that opens a sheet: a month you page through, hour and minute wheels that tick, or both. | `npx unlockos add DateField` |
+| [Select](https://unlockos.app/components/select) | A field that opens a sheet of choices with icons, a second line and a check; search for long lists. | `npx unlockos add Select` |
+| [RangeSlider](https://unlockos.app/components/range-slider) | Two thumbs on one track for a range; the part between takes the user's light, each step ticks. | `npx unlockos add RangeSlider` |
+| [StarRating](https://unlockos.app/components/star-rating) | Stars to tap or slide across; each newly lit star pops. | `npx unlockos add StarRating` |
+| [TagInput](https://unlockos.app/components/tag-input) | Tags in one field: Enter or a comma makes a chip, backspace removes one, suggestions underneath. | `npx unlockos add TagInput` |
+| [SearchSuggest](https://unlockos.app/components/search-suggest) | A search field with recent searches (removable), suggestions with the typed part in bold, and trending chips. | `npx unlockos add SearchSuggest` |
 | [CardInput](https://unlockos.app/components/card-input) | A card form whose card face fills in as you type and flips for the security code; brand, spacing, expiry and checksum checks. | `npx unlockos add CardInput` |
 | [PasswordField](https://unlockos.app/components/password-field) | Password with show/hide, a four-step strength meter and a checklist that ticks as you type. | `npx unlockos add PasswordField` |
 
@@ -424,6 +443,12 @@ Whole screens, built only from the parts above.
 | [SignInScreen](https://unlockos.app/components/sign-in-screen) | Apple, Google, or an emailed link (no passwords). | `npx unlockos add SignInScreen` |
 | [PaywallScreen](https://unlockos.app/components/paywall-screen) | The orb moves through its states (Pro = everything it can do); each feature carries the light of the state it unlocks. | `npx unlockos add PaywallScreen` |
 | [StatesScreen](https://unlockos.app/components/states-screen) | Copy and actions for empty, offline, error, blocked mic. | `npx unlockos add StatesScreen` |
+| [CodeSignInScreen](https://unlockos.app/components/code-sign-in-screen) | A one-time code by text or email: where to send it, then the code fills its boxes, resend after a countdown. | `npx unlockos add CodeSignInScreen` |
+| [DeleteAccountScreen](https://unlockos.app/components/delete-account-screen) | What goes with it, an optional reason, hold to delete, each step ticks off, a goodbye. | `npx unlockos add DeleteAccountScreen` |
+| [ProfileScreen](https://unlockos.app/components/profile-screen) | Photo, name, email, phone with country, birthday and interests; Save lights up only when something changed. | `npx unlockos add ProfileScreen` |
+| [NotifyScreen](https://unlockos.app/components/notify-screen) | Real examples drop in, then Turn on or Not now, before the system asks. | `npx unlockos add NotifyScreen` |
+| [UpdateScreen](https://unlockos.app/components/update-screen) | An update the app needs (what's new, Update now) or maintenance (when it'll be back, Check again). | `npx unlockos add UpdateScreen` |
+| [InboxScreen](https://unlockos.app/components/inbox-screen) | Notifications by day, unread lit by their state, All or Unread, swipe to read or delete. | `npx unlockos add InboxScreen` |
 
 ## AI tools
 

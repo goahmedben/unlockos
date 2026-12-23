@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Docs
+    url: https://unlockos.app/docs/introduction
+    about: Install, theming, the CLI and the MCP server.
+  - name: Security report
+    url: https://github.com/goahmedben/unlockos/security/advisories/new
+    about: Report a vulnerability privately.
