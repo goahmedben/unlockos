@@ -145,6 +145,7 @@ Keep the idea when you rebrand: each state casts its own light. Five states in o
 | `ImagePromptBar` | Image settings above an image prompt: shape drawn to scale, style, how many. | `value`, `onChange`, `aspects`, `styles`, `maxCount` |
 | `TokenMeter` | How much of the context or plan is used: a small ring for the composer or a bar with numbers. Cool, then warm past 80%, red when full. | `used`, `limit`, `variant`, `unit` |
 | `ModeToggles` | Search (teal), Think (violet), Create (magenta) chips under the composer; each takes its state's light when on. | `value`, `onChange`, `modes`, `single`, `onLocked` |
+| `RewriteEditor` | Select words and pick Rewrite, Shorter, Friendlier or Fix: the suggestion shows under the text, old words struck through; keep it or leave it. Wire `onRewrite` to your server. | `value`, `onChange`, `onRewrite`, `glow` |
 
 ### Answer cards: `cards/`
 | Part | What it does | Main props |
@@ -256,6 +257,9 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 | `PhotoStrip` | A photobooth strip of three frames that flash and develop one by one when it becomes active. | `photos`, `label`, `active`, `width` |
 | `PolaroidDeck`, `Polaroid` | Polaroids on graph paper take turns: the front one slides off and tucks in at the back while the next settles forward and the caption follows. `scatter` throws them across the page. | `items`, `interval`, `scatter`, `onChange`, `card` |
 | `AudioPlayer` | A generated track or voice clip: level bars you can scrub, play and pause. | `title`, `sub`, `duration`, `position`, `playing`, `onToggle`, `onSeek`, `levels` |
+| `VideoControls` | Controls over any video (pair with expo-video): tap to show, play and pause, drag to seek, double-tap a side to skip 10 s, speed, captions, full screen; they fade while playing. | `playing`, `position`, `duration`, `onPlay`, `onPause`, `onSeek`, `rate`, `onRate`, `captions`, `onCaptions` |
+| `CameraFrame` | A camera screen around any camera view (pair with expo-camera): flash, flip, zoom chips, modes, a shutter that squeezes and flashes, the last shot, a grid. | `onShutter`, `onFlip`, `flash`, `onFlash`, `zooms`, `zoom`, `onZoom`, `modes`, `mode`, `lastShot` |
+| `DocViewer` | Paper pages with marked passages; give it a highlight id and it scrolls there and pulses it, for cited answers. | `pages`, `highlights`, `focus`, `title`, `height` |
 
 ### Feedback and status: `feedback/`
 | Part | What it does | Main props |
@@ -298,6 +302,7 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 |---|---|---|
 | `Button` | Primary (ink), secondary, ghost. `glow` lights it from beneath for the one main action on a screen; `loading` swaps the icon for a thinking orb. Takes a kit icon name or any element (brand marks). | `label`, `onPress`, `variant`, `icon`, `glow`, `loading`, `disabled`, `size` |
 | `Toggle` | Switch with a spring. On = the user's light (cool), with a soft glow in dark mode. | `value`, `onChange`, `label` |
+| `ActionMenu` | A round button that opens into a stack of labelled actions springing up in turn; the + turns to ×. | `actions`, `icon`, `label`, `scrim` |
 | `Segmented` | A few equal choices with a sliding thumb. | `options`, `value`, `onChange`, `label` |
 | `Slider` | Drag or tap anywhere on the track; the filled part takes the user's light. Screen readers can step it. | `value`, `onChange`, `min`, `max`, `step`, `label`, `format` |
 | `TickRuler` | Drag a ruler sideways to pick a number: ticks swell past the needle, each step clicks, a flick coasts and settles. | `value`, `onChange`, `min`, `max`, `step`, `major`, `format` |
@@ -343,6 +348,7 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 | Part | What it does | Main props |
 |---|---|---|
 | `DocumentToData` | A receipt or form turned into fields: a light sweeps the page while your model reads, values type in one by one, unsure ones lit warm to check; tap any to fix. | `image`, `fields`, `reading`, `onChange`, `onConfirm` |
+| `QrFrame` | A scanning window over the camera: the outside dims, corners breathe, a line sweeps; when a code is read the corners snap in and a check pops. | `found`, `hint`, `foundLabel`, `box`, `glow` |
 
 ### Overlays: `overlays/`
 | Part | What it does | Main props |
@@ -406,6 +412,18 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 | `WidgetDrop`, `DropApp` | Add to Home, shown: the widget preview arcs into its slot on a home grid, lands with a ring in its state light, and the apps around it make room. | `added`, `children`, `width`, `apps`, `glow`, `onLanded` |
 | `LevelHalo` | An XP ring lit by one state light: points fill it, a full ring bursts with confetti, the level rolls up and the ring starts again. | `xp`, `per`, `size`, `unit`, `glow` |
 
+### Charts: `charts/`
+Colours come from `series.ts` (`seriesColor`), checked for colour-blind separation in both themes; values and labels stay in text colours.
+
+| Part | What it does | Main props |
+|---|---|---|
+| `BarChart` | Bars rise one after another; slide across to read each; one bar marked as now, a dashed goal. | `data`, `height`, `glow`, `format`, `current`, `goal`, `title` |
+| `Sparkline` | A small line that draws itself, with the latest value and the change. | `points`, `width`, `height`, `label`, `value`, `delta`, `invert` |
+| `DonutChart` | Slices sweep round with gaps; tap a slice or its row to see its share in the middle. | `data`, `size`, `thickness`, `format`, `centerLabel`, `legend` |
+| `Gauge` | A 240° arc that fills on a spring, a needle, rolling digits, the band the value is in. | `value`, `min`, `max`, `label`, `format`, `bands`, `glow` |
+| `YearHeatmap` | A square per day in one light, darker for more; tap a day to read it. | `values`, `end`, `weeks`, `format`, `glow`, `cell` |
+| `ActivityRings` | Nested rings fill toward their goals in turn; past the goal, a brighter lap. | `rings`, `size`, `legend` |
+
 ### Insights: `insights/`
 | Part | What it does | Main props |
 |---|---|---|
@@ -416,6 +434,8 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 |---|---|---|
 | `TabBar` | Bottom navigation; a soft light slides to the active tab; badges on tabs. Fits Expo Router's custom tab bar. | `tabs`, `value`, `onChange`, `glow` |
 | `SearchBar` | Edged cool while focused; × clears; Cancel leaves search. | `value`, `onChange`, `placeholder`, `onSubmit`, `onCancel` |
+| `SwipeTabs` | Pages you swipe between; the underline follows your finger and stretches between labels; badges. | `tabs`, `height`, `initial`, `onChange` |
+| `Accordion` | Answers that open in place to their own height on a spring; one at a time unless `multiple`. | `items`, `multiple`, `initial` |
 | `KeyboardSafe` | Keeps a composer or form above the keyboard on iOS and Android. | `offset` |
 
 ### Screens: `src/screens/`
