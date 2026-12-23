@@ -298,6 +298,8 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 | `Slider` | Drag or tap anywhere on the track; the filled part takes the user's light. Screen readers can step it. | `value`, `onChange`, `min`, `max`, `step`, `label`, `format` |
 | `TickRuler` | Drag a ruler sideways to pick a number: ticks swell past the needle, each step clicks, a flick coasts and settles. | `value`, `onChange`, `min`, `max`, `step`, `major`, `format` |
 | `SlideToStart` | Drag the knob along the pill to start or pay: the trail lights behind it, the label fades, a haptic marks the end, early release springs home, and an idle nudge shows it moves. | `label`, `onDone`, `doneLabel`, `icon`, `glow`, `resetKey` |
+| `RingSelect`, `RingItem` | Beads on an oval: drag round it or tap one to pick; the picked bead lights in one state colour and its number rolls in the middle. For seats, teeth, slots, sizes. | `items`, `value`, `onChange`, `caption`, `width`, `height`, `glow` |
+| `UploadPill` | A file chip that fills with one state light as it uploads, then the cancel turns into a check. | `name`, `meta`, `progress`, `done`, `onCancel`, `glow` |
 | `Field` | Labelled text field. Focus takes the cool light; an error replaces the hint. Passes any TextInput prop through. | `label`, `icon`, `error`, `hint`, … |
 | `PageDots` | Page indicator; the current dot stretches into a bar. | `count`, `index`, `color` |
 | `SettingsGroup`, `SettingsRow` | Titled cards of rows: icon, label, value, chevron, toggle, or any control on the right. Destructive rows ask for a second tap within 3 s. | `label`, `icon`, `value`, `onPress`, `toggle`, `right`, `destructive`, `confirmLabel` |
@@ -353,6 +355,11 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 | `CurrencyPicker`, `Currency` | A pill with the symbol and code that opens a short list of currencies (symbol, code, a second line), below or above it. The chevron turns as it opens. Free. | `options`, `value`, `onChange`, `label`, `width` |
 | `Citylight`, `CITIES`, `CityId` | A drawn city skyline (San Francisco, London, Paris, Zurich, Tokyo) that follows a choice: change `city` and the old one sinks while the new one rises, far then near; at night the sun sets, the moon rises, windows and landmarks light and stars twinkle. In `kit/scenes`. | `city`, `night`, `height`, `fade`, `children` |
 | `CityClock`, `zoneTime` | A city's local time on its skyline: night there turns the card to night. Minutes roll. In `kit/scenes`. | `city`, `timeZone`, `at`, `label`, `note`, `nightFrom`, `nightTo`, `height` |
+| `Postmark` | A perforated stamp with a city scene: flip `stamped` and a rubber stamp drops on the corner with a thunk and a buzz, leaving an inked postmark with the date. In `kit/scenes`. | `city`, `stamped`, `date`, `value`, `width`, `behind`, `onStamped` |
+| `DriverTrack` | A car coming to you on a drawn map (no map SDK): the route lights as it's travelled, the car turns along the roads, the pickup pulses, the minutes roll and become "Here". In `kit/scenes`. | `progress`, `minutes`, `route`, `arrivedLabel`, `width`, `height`, `glow` |
+| `Bouquet`, `StemTray`, `FLOWERS` | A bouquet that builds itself: each stem springs out of the vase and the rest fan out to make room; wrap it and paper and a bow slide up. `StemTray` adds stems. In `kit/scenes`. | `stems`, `wrapped`, `width`, `height`, `glow` |
+| `ReceiptPrint` | A paper receipt that feeds out of a slot a line at a time, a buzz per line, with a torn zigzag edge. For a bill, a week's hours, an order. In `kit/scenes`. | `title`, `lines`, `total`, `print`, `width`, `onPrinted` |
+| `MonthDial` | A dial of the twelve months: drag it round and it ticks past each month, then settles with the chosen one lit at the top and its name in the middle. In `kit/time`. | `value`, `onChange`, `sub`, `size`, `glow`, `labels` |
 
 ### Motion: `motion/`
 | Part | What it does | Main props |
@@ -366,6 +373,7 @@ From a `ChatSource`, cards arrive as `{ type: 'card', card: { kind, data } }` (k
 | `BadgeShelf`, `Medal`, `BadgeItem` | A shelf of medals (our own medallion art), earned in colour and the rest as dashed outlines. Tap one and it flies up big; swipe to the next, Back puts it home. | `badges`, `columns`, `onShare` |
 | `Flare` | A burst of light in the state colour around what it wraps: a ring, rays, sparks. | `fire`, `glow`, `size` |
 | `GlyphSwap` | The icon, picture or orb squashes out and bounces in when its content changes. | `swapKey`, `size` |
+| `Blinds` | Switch between two contents in slats: each slat of the new one turns open in turn over the old, like blinds. For a month, a photo, a plan. | `k`, `width`, `height`, `slats`, `radius` |
 | `Unfold` | A row or card grows into its own full screen and shrinks back into place on close. | `closed`, `opened`, `radius` |
 | `TrailTabBar` | TabBar where a streak of light runs from the old tab to the new one. | `tabs`, `value`, `onChange`, `glow` |
 | `SpendConfirm` | Spending credits start to finish: approve, the button confirms, a credit flies to the balance, the digits roll down, the result flares. | `title`, `cost`, `balance`, `onConfirm`, `unit` |
@@ -420,6 +428,10 @@ Templates built only from kit parts, each with demo defaults so it runs on its o
 - **Leaderboard**: the top three rise on a podium (again when you change the period), the rest in a list with your row lit, and a badges shelf in a sheet.
 - **Local pricing**: a paywall card in the buyer's currency; the skyline moves to that currency's city as the price rolls, and the card's theme switch turns it to night.
 - **Time zones**: a team's cities on their skylines at local time; drag Plan a time and every clock moves, night where people will be asleep.
+- **Passport**: pick a trip and a rubber stamp lands on its city with a thunk; collected stamps fill the book below.
+- **Ride**: pick a ride, book it, and watch the car come along the route on a drawn map with the minutes rolling down, then the driver card says they're here.
+- **Bouquet**: tap stems into a vase and they fan out, wrap it in paper and a bow, see the bill, send it.
+- **Year planner**: turn a dial of months; each month's scene opens in slats like blinds, with its plans underneath.
 
 The auth, purchase and storage calls are yours: each screen takes them as props and shows loading and errors.
 

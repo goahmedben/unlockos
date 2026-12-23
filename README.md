@@ -12,7 +12,7 @@
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-111111?style=flat-square"></a>
   <a href="https://www.npmjs.com/package/unlockos"><img alt="npm: unlockos" src="https://img.shields.io/npm/v/unlockos?style=flat-square&color=111111&label=npm"></a>
   <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo%20SDK-58-111111?style=flat-square">
-  <img alt="95 free parts" src="https://img.shields.io/badge/free%20parts-95-2f6fe0?style=flat-square">
+  <img alt="98 free parts" src="https://img.shields.io/badge/free%20parts-98-2f6fe0?style=flat-square">
   <img alt="4 free screens" src="https://img.shields.io/badge/free%20screens-4-2f6fe0?style=flat-square">
 </p>
 
@@ -31,12 +31,12 @@
 </p>
 
 <p align="center">
-  Updated December 23, 2026 · 95 parts · 4 screens
+  Updated December 23, 2026 · 98 parts · 4 screens
 </p>
 
 UnlockOS is a kit of animated parts and screens for AI apps, built for Expo and React Native. The source goes into your app, so you can change anything.
 
-- **95 free parts and 4 free screens:** the composer, streamed answers, the orb, sheets, menus, fields, answer cards and more
+- **98 free parts and 4 free screens:** the composer, streamed answers, the orb, sheets, menus, fields, answer cards and more
 - **Lit by what the AI is doing.** Every part uses the same lights: cool blue at rest, violet while thinking, teal while searching, magenta while creating, warm while answering
 - **Dark and light,** each tuned on its own, with an animated theme switch
 - **Native.** Reanimated, Skia and SVG, on iOS, Android and the web
@@ -217,9 +217,9 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 
 ## Parts
 
-95 free parts, grouped as on the site. Click a name for the live preview, props and files.
+98 free parts, grouped as on the site. Click a name for the live preview, props and files.
 
-[Theme](#theme) (3) · [Backgrounds](#backgrounds) (2) · [Orb](#orb) (2) · [Glow](#glow) (1) · [Chat](#chat) (10) · [Responses](#responses) (7) · [Prompt input](#prompt-input) (2) · [Answer cards](#answer-cards) (6) · [Indicators](#indicators) (2) · [Feedback and status](#feedback-and-status) (2) · [Mobile](#mobile) (6) · [Controls](#controls) (17) · [Forms](#forms) (2) · [Overlays](#overlays) (4) · [Display](#display) (10) · [Motion](#motion) (13) · [Navigation and layout](#navigation-and-layout) (3) · [Inputs](#inputs) (2) · [Icons](#icons) (1)
+[Theme](#theme) (3) · [Backgrounds](#backgrounds) (2) · [Orb](#orb) (2) · [Glow](#glow) (1) · [Chat](#chat) (10) · [Responses](#responses) (7) · [Prompt input](#prompt-input) (2) · [Answer cards](#answer-cards) (6) · [Indicators](#indicators) (2) · [Feedback and status](#feedback-and-status) (2) · [Mobile](#mobile) (6) · [Controls](#controls) (19) · [Forms](#forms) (2) · [Overlays](#overlays) (4) · [Display](#display) (10) · [Motion](#motion) (14) · [Navigation and layout](#navigation-and-layout) (3) · [Inputs](#inputs) (2) · [Icons](#icons) (1)
 
 ### Theme
 
@@ -329,6 +329,8 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 | [Slider](https://unlockos.app/components/slider) | Drag or tap anywhere on the track; the filled part takes the user's light. | `npx unlockos add Slider` |
 | [TickRuler](https://unlockos.app/components/tick-ruler) | Drag a ruler sideways to pick a number: ticks swell past the needle, each step clicks, a flick coasts and settles. | `npx unlockos add TickRuler` |
 | [SlideToStart](https://unlockos.app/components/slide-to-start) | Drag the knob along the pill to start or pay: the trail lights behind it, the label fades, a haptic marks the end, early release springs home, and an idle nudge shows it moves. | `npx unlockos add SlideToStart` |
+| [RingSelect](https://unlockos.app/components/ring-select) | Beads on an oval: drag round it or tap one to pick; the picked bead lights in one state colour and its number rolls in the middle. | `npx unlockos add RingSelect` |
+| [UploadPill](https://unlockos.app/components/upload-pill) | A file chip that fills with one state light as it uploads, then the cancel turns into a check. | `npx unlockos add UploadPill` |
 | [Field](https://unlockos.app/components/field) | Labelled text field. | `npx unlockos add Field` |
 | [PageDots](https://unlockos.app/components/page-dots) | Page indicator; the current dot stretches into a bar. | `npx unlockos add PageDots` |
 | [SettingsGroup](https://unlockos.app/components/settings-group) | Titled cards of rows: icon, label, value, chevron, toggle, or any control on the right. | `npx unlockos add SettingsGroup` |
@@ -382,6 +384,7 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 | [GoalBlocks](https://unlockos.app/components/goal-blocks) | Progress as blocks that fill one by one with a pop; a flare when the goal is reached. | `npx unlockos add GoalBlocks` |
 | [Flare](https://unlockos.app/components/flare-2) | A burst of light in the state colour around what it wraps: a ring, rays, sparks. | `npx unlockos add Flare` |
 | [GlyphSwap](https://unlockos.app/components/glyph-swap) | The icon, picture or orb squashes out and bounces in when its content changes. | `npx unlockos add GlyphSwap` |
+| [Blinds](https://unlockos.app/components/blinds) | Switch between two contents in slats: each slat of the new one turns open in turn over the old, like blinds. | `npx unlockos add Blinds` |
 | [HoldButton](https://unlockos.app/components/hold-button) | Hold to confirm: a light fills the button from the left; let go early and it drains back. | `npx unlockos add HoldButton` |
 | [CopyValue](https://unlockos.app/components/copy-value) | A labelled value with copy: the icon squashes into a tick and a Copied chip grows out. | `npx unlockos add CopyValue` |
 | [MaskedValue](https://unlockos.app/components/masked-value) | Hide a balance or key: each character flips into a dot, one after another. | `npx unlockos add MaskedValue` |
@@ -499,7 +502,7 @@ DESIGN.md             design rules for people and coding agents
 
 ## UnlockOS Pro
 
-[UnlockOS Pro](https://unlockos.app/pricing) adds 150 more parts, 16 screens and 7 complete app templates: answer cards for travel, shopping and health, voice parts, more orb looks, bold backgrounds, theme switch shapes, and apps you can ship.
+[UnlockOS Pro](https://unlockos.app/pricing) adds 155 more parts, 20 screens and 7 complete app templates: answer cards for travel, shopping and health, voice parts, more orb looks, bold backgrounds, theme switch shapes, and apps you can ship.
 
 - The source of every Pro item, added with the same CLI or through the MCP server
 - Every new Pro release, and updates to the ones you have
