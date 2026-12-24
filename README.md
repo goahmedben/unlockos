@@ -12,7 +12,7 @@
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-111111?style=flat-square"></a>
   <a href="https://www.npmjs.com/package/unlockos"><img alt="npm: unlockos" src="https://img.shields.io/npm/v/unlockos?style=flat-square&color=111111&label=npm"></a>
   <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo%20SDK-58-111111?style=flat-square">
-  <img alt="112 free parts" src="https://img.shields.io/badge/free%20parts-112-2f6fe0?style=flat-square">
+  <img alt="114 free parts" src="https://img.shields.io/badge/free%20parts-114-2f6fe0?style=flat-square">
   <img alt="10 free screens" src="https://img.shields.io/badge/free%20screens-10-2f6fe0?style=flat-square">
 </p>
 
@@ -31,12 +31,12 @@
 </p>
 
 <p align="center">
-  Updated December 24, 2026 · 112 parts · 10 screens
+  Updated December 24, 2026 · 114 parts · 10 screens
 </p>
 
 UnlockOS is a kit of animated parts and screens for AI apps, built for Expo and React Native. The source goes into your app, so you can change anything.
 
-- **112 free parts and 10 free screens:** the composer, streamed answers, the orb, sheets, menus, fields, answer cards and more
+- **114 free parts and 10 free screens:** the composer, streamed answers, the orb, sheets, menus, fields, answer cards and more
 - **Lit by what the AI is doing.** Every part uses the same lights: cool blue at rest, violet while thinking, teal while searching, magenta while creating, warm while answering
 - **Dark and light,** each tuned on its own, with an animated theme switch
 - **Native.** Reanimated, Skia and SVG, on iOS, Android and the web
@@ -227,9 +227,9 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 
 ## Parts
 
-112 free parts, grouped as on the site. Click a name for the live preview, props and files.
+114 free parts, grouped as on the site. Click a name for the live preview, props and files.
 
-[Theme](#theme) (3) · [Backgrounds](#backgrounds) (2) · [Orb](#orb) (2) · [Glow](#glow) (1) · [Chat](#chat) (10) · [Responses](#responses) (7) · [Prompt input](#prompt-input) (2) · [Answer cards](#answer-cards) (6) · [Indicators](#indicators) (2) · [Feedback and status](#feedback-and-status) (3) · [Mobile](#mobile) (6) · [Controls](#controls) (20) · [Forms](#forms) (10) · [Overlays](#overlays) (4) · [Display](#display) (10) · [Motion](#motion) (14) · [Charts](#charts) (2) · [Navigation and layout](#navigation-and-layout) (5) · [Inputs](#inputs) (2) · [Icons](#icons) (1)
+[Theme](#theme) (3) · [Backgrounds](#backgrounds) (2) · [Orb](#orb) (2) · [Glow](#glow) (1) · [Chat](#chat) (10) · [Responses](#responses) (7) · [Prompt input](#prompt-input) (2) · [Answer cards](#answer-cards) (6) · [Indicators](#indicators) (2) · [Feedback and status](#feedback-and-status) (3) · [Mobile](#mobile) (6) · [Controls](#controls) (20) · [Forms](#forms) (10) · [Overlays](#overlays) (4) · [Display](#display) (10) · [Motion](#motion) (14) · [Charts](#charts) (2) · [Languages](#languages) (2) · [Navigation and layout](#navigation-and-layout) (5) · [Inputs](#inputs) (2) · [Icons](#icons) (1)
 
 ### Theme
 
@@ -420,6 +420,13 @@ More in the [theming docs](https://unlockos.app/docs/theming).
 | [BarChart](https://unlockos.app/components/bar-chart) | Bars rise one after another; slide across to read each; one bar marked as now, a dashed goal. | `npx unlockos add BarChart` |
 | [Sparkline](https://unlockos.app/components/sparkline) | A small line that draws itself, with the latest value and the change. | `npx unlockos add Sparkline` |
 
+### Languages
+
+| Part | What it does | Add |
+| --- | --- | --- |
+| [I18nProvider](https://unlockos.app/components/i18n-provider) | Strings per language with {placeholders} and plurals by each language's rules; numbers and dates in its format; falls back to your first language. | `npx unlockos add I18nProvider` |
+| [applyDirection](https://unlockos.app/components/apply-direction) | Right to left for Arabic, Hebrew, Persian, Urdu: switches the layout (native after a reload, web at once) and flips arrows and swipes. | `npx unlockos add applyDirection` |
+
 ### Navigation and layout
 
 | Part | What it does | Add |
@@ -537,7 +544,7 @@ DESIGN.md             design rules for people and coding agents
 
 ## UnlockOS Pro
 
-[UnlockOS Pro](https://unlockos.app/pricing) adds 167 more parts, 20 screens and 12 complete app templates: answer cards for travel, shopping and health, voice parts, more orb looks, bold backgrounds, theme switch shapes, and apps you can ship.
+[UnlockOS Pro](https://unlockos.app/pricing) adds 171 more parts, 20 screens and 12 complete app templates: answer cards for travel, shopping and health, voice parts, more orb looks, bold backgrounds, theme switch shapes, and apps you can ship.
 
 - The source of every Pro item, added with the same CLI or through the MCP server
 - Every new Pro release, and updates to the ones you have

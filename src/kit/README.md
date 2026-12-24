@@ -424,6 +424,22 @@ Colours come from `series.ts` (`seriesColor`), checked for colour-blind separati
 | `YearHeatmap` | A square per day in one light, darker for more; tap a day to read it. | `values`, `end`, `weeks`, `format`, `glow`, `cell` |
 | `ActivityRings` | Nested rings fill toward their goals in turn; past the goal, a brighter lap. | `rings`, `size`, `legend` |
 
+### Services: `services/`
+Adapters for the services most apps add before launch. Each takes the SDK you install (react-native-purchases, @supabase/supabase-js, expo-notifications), so the kit itself depends on none of them. Only public keys go in the app.
+
+| Part | What it does | Main props |
+|---|---|---|
+| `revenueCat`, `usePro` | (`services/purchases.ts`) RevenueCat for PaywallScreen: plans with store prices, purchase, restore, Pro on or off as it changes. | `apiKey`, `entitlement`, `userId` |
+| `supabaseAuth`, `useSession` | (`services/auth.ts`) Supabase sign in for CodeSignInScreen and SignInScreen: email or phone codes, Apple and Google ID tokens, sign out, delete account through an Edge Function. | `client` |
+| `useSynced` | (`services/sync.ts`) usePersisted that also syncs to a Supabase table per user, with Row Level Security; keeps working offline. | `client`, `userId`, `key`, `initial` |
+| `notifications` | (`services/push.ts`) expo-notifications for NotifyScreen: ask, the push token, reminders at a time or daily, where a tapped notification goes. | `Notifications` |
+
+### Languages: `i18n/`
+| Part | What it does | Main props |
+|---|---|---|
+| `I18nProvider`, `useI18n` | (`i18n/i18n.tsx`) Strings per language with {placeholders} and plurals by each language's rules; numbers and dates in its format; falls back to your first language. | `strings`, `locale` |
+| `applyDirection`, `isRTL`, `mirror` | (`i18n/i18n.tsx`) Right to left for Arabic, Hebrew, Persian, Urdu: switches the layout (native after a reload, web at once) and flips arrows and swipes. | `rtl` |
+
 ### Insights: `insights/`
 | Part | What it does | Main props |
 |---|---|---|
